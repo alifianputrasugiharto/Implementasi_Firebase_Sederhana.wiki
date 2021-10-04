@@ -180,6 +180,7 @@ File penyimpanan game akan dikirim ke Storage Firebase. Implementasi ini memerlu
 
 ## 4. Technical Design
 ## 4.1 Diagram Class<br>
+![](https://github.com/alifianputrasugiharto/Implementasi_Firebase_Sederhana/blob/main/Digram%20Active.jpg)
 
 ## 4.2 Activity Diagram<br>
 ![](https://github.com/alifianputrasugiharto/Implementasi_Firebase_Sederhana/blob/main/Flowchart%20Incremental.png)
