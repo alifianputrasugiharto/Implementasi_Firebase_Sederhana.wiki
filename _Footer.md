@@ -117,39 +117,39 @@ Game manager akan mengeksekusi fungsi auto-collect atau auto mengambil coin seti
 ## 3.4. Tap to Collect Coin
 Player dapat tap-tap pada coin yang berputar di layer untuk mendapatkan coin yang lebih banyak. Banyaknya coin uang didapatkan setiap tap adalah output dari gold resources yang sudah terunlock.
 
-3.4.1 Selected Implementation 1 - Tap Area
+## 3.4.1 Selected Implementation 1 - Tap Area
 Dengan membuat game object Tap Area yang mencakup semua area yang dapat di tap oleh player akan mendapatkan coin tambahan.
 
 ## 3.5. Achievement
 Player akan mendapatkan achievement atau penghargaan di setiap unlock resource baru.
 
-3.5.1. Selected Implementation 
+## 3.5.1. Selected Implementation 
 Buat singleton guna untuk meng-handle ketika player unlock resource baru. Karena hanya diperlukan satu instance
 
 ## 3.6. Local Save Game
 Keseluruhan progress pada player akan disimpan di sebuah file save game, sehingga tidak akan kereset progressnya ketika game dikeluarkan.
 
-3.6.1. Selected Implementation 
+## 3.6.1. Selected Implementation 
 PlayerPrefs dapat digunakan untuk menyimpan save game. Lalu membuat juga file save game secara manual agar dapat di enkripsi dengan metode apapun. Saves game menggunakan playpref dapat lebih cepat dan sudah di dukung Unity
 
 ## 3.7. Cloud Save Game
 Menyimpan game lokal yang akan dikirim di server cloud atau awan dengan menggunakan firebase.
 
-3.7.1. Selected Implementation 
+## 3.7.1. Selected Implementation 
 File penyimpanan game akan dikirim ke Storage Firebase. Implementasi ini memerlukan Firebase Unity SDK. Alasannya file penyimpanan game disimpan di storage firebase, dikarenakan lebih mudah di-implementasikan dan di firebase sudah di desain untuk aplikasi mobile.
 
 <br>
 
 
 ## 4. Technical Design
-4.2 Diagram Class<br>
+## 4.1 Diagram Class<br>
 
-4.2 Activity Diagram<br>
+## 4.2 Activity Diagram<br>
 ![](https://github.com/alifianputrasugiharto/Implementasi_Firebase_Sederhana/blob/main/Flowchart%20Incremental.png)
 
 <br>
 ## 5. Administrative Data
-5.1 Firebase
+## 5.1 Firebase
 <table>
 <tr>
 <th>Email</th>
