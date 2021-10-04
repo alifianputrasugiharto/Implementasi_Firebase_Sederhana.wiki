@@ -138,9 +138,11 @@ Menyimpan game lokal yang akan dikirim di server cloud atau awan dengan mengguna
 3.7.1. Selected Implementation 
 File penyimpanan game akan dikirim ke Storage Firebase. Implementasi ini memerlukan Firebase Unity SDK. Alasannya file penyimpanan game disimpan di storage firebase, dikarenakan lebih mudah di-implementasikan dan di firebase sudah di desain untuk aplikasi mobile.
 
+<br>
 
 
-
+## 4. Technical Design
+4.1 Class Diagram
 
 
 
