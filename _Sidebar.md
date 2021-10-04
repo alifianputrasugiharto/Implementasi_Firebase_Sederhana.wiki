@@ -1,27 +1,35 @@
 # Table of Content
 
-Template Version history1
-Content version history2
-Table of Content3
-1Introduction4
-2Technical Overview4
-2.1Target System Requirements4
-2.2Tools Used4
-2.3Engines & Middleware5
-2.4File Format5
-2.5Technical Code5
-3Technical Feature5
-3.1Feature A5
-3.2Feature B6
-4Technical Design6
-4.1System Architecture6
-4.2Class Diagram7
-4.3Database Diagram8
-5Administrative Data8
-5.1Server8
-5.2Database8
-5.3Other8
-6Reusable Codes8
-6.1FB Module8
-6.2Blablabla Module9
-7Other Notes9
+<a href = "">Table of Content <br>
+<a href = "">Template Version history1 <br>
+<a href = "">Content version history2 <br>
+<a href = "">Table of Content3 <br>
+<a href = "">1Introduction <br>
+<a href = "">2Technical Overview <br>
+<a href = "">2.1Target System Requirements <br>
+<a href = "">2.2Tools Used <br>
+<a href = "">2.3Engines & Middleware <br>
+<a href = "">2.4File Format <br>
+<a href = "">2.5Technical Code <br>
+<a href = "">3Technical Feature <br>
+<a href = "">3.1 Unlock Resource <br>
+<a href = "">3.1.1 Selected Implementation <br>
+<a href = "">3.2 Upgrade Level Resource <br>
+<a href = "">3.2.1 Selected Implementation <br>
+<a href = "">3.3 Auto Collect Coin <br>
+<a href = "">3.3.1 Selected Implementation <br>
+<a href = "">3.4 Tap to Collect Coin <br>
+<a href = "">3.4.1 Selected Implementation <br>
+<a href = "">3.5 Achievment <br>
+<a href = "">3.5.1 Selected Implementation<br>
+<a href = "">3.6 Local Save Game <br>
+<a href = "">3.6.1 Selected Implementation<br>
+<a href = "">3.7 Cloud Save Game<br>
+<a href = "">3.7.1 Selected Implementation<br>
+<a href = "">4 Technical Design<br>
+<a href = "">4.1 Diagram Class<br>
+<a href = "">4.2 Diagram Activity<br>
+<a href = "">4.3 Database Diagram8<br>
+<a href = "">5. Administrative Data<br>
+<a href = "">6. Other Note<br>
+
