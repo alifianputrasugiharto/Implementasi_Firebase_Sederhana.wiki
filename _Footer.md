@@ -142,10 +142,27 @@ File penyimpanan game akan dikirim ke Storage Firebase. Implementasi ini memerlu
 
 
 ## 4. Technical Design
-4.1 Class Diagram
+4.2 Diagram Class<br>
 
+4.2 Activity Diagram<br>
+![](https://github.com/alifianputrasugiharto/Implementasi_Firebase_Sederhana/blob/main/Flowchart%20Incremental.png)
 
+<br>
+## 5. Administrative Data
+5.1 Firebase
+<table>
+<tr>
+<th>Email</th>
+</tr>
+<tr>
+<td>Kirim pesan ke alifianputra376@gmail.com untuk mengetahui informasi lebih lanjut</td>
+</tr>
+</table>
 
+<br>
+
+## 6. Other Notes
+TDD (Technical Document Design) guna untuk menyelesaikan tugas DILo game academy
 
 		
 			
