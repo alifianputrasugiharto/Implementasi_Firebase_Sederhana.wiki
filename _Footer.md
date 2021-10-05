@@ -75,7 +75,7 @@ Pada game ini diimplementasikan fitur-fitur berikut : <br>
 
 ## 2. Tecnical Overview <br>
 ## 2.1 Target System Requirements <br>
-Platform/OS: Android 4.1 Jelly Bean API Level 18
+Platform/OS: Android 4.1 Jelly Bean API Level 16 <br>
 RAM: 512
 ## 2.2 Tools Used <br>
 <table>
